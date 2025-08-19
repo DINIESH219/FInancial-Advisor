@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monthly Expense Management Solution</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg {
+            background-color: rgba(171, 247, 20, 0);
+        }
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .stress-shake {
+            animation: shake 0.5s infinite;
+        }
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-2px); }
+            75% { transform: translateX(2px); }
+        }
+    </style>
+</head>
+<body class="gradient-bg min-h-screen flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl shadow-2xl max-w-5xl w-full overflow-hidden">
+        
+        <!-- Professional Header -->
+        <div class="bg-gradient-to-r from-gray-900 to-gray-700 text-white text-center py-6">
+            <h1 class="text-3xl md:text-4xl font-bold tracking-wide">FINANCIAL ADVISOR</h1>
+            <p class="text-gray-300 mt-2">Professional Monthly Expense Management</p>
+        </div>
+        
+        <div class="p-8">
+        
+        <!-- Main Visual Story -->
+        <div class="grid md:grid-cols-2 gap-12 items-center mb-8">
+            
+            <!-- Left Side - People Struggling -->
+            <div class="text-center">
+                <h2 class="text-2xl font-bold text-red-600 mb-6">Before: Financial Chaos</h2>
+                
+                <!-- SVG Illustration of Struggling People -->
+                <svg viewBox="0 0 400 300" class="w-full h-64 mb-4">
+                    <!-- Background -->
+                    <rect width="400" height="300" fill="#fef2f2"/>
+                    
+                    <!-- Stressed Person 1 -->
+                    <g class="stress-shake">
+                        <!-- Head -->
+                        <circle cx="100" cy="80" r="25" fill="#fbbf24"/>
+                        <!-- Face - worried -->
+                        <circle cx="92" cy="75" r="2" fill="#000"/>
+                        <circle cx="108" cy="75" r="2" fill="#000"/>
+                        <path d="M 90 90 Q 100 85 110 90" stroke="#000" stroke-width="2" fill="none"/>
+                        <!-- Body -->
+                        <rect x="85" y="105" width="30" height="50" rx="15" fill="#3b82f6"/>
+                        <!-- Arms - pulling hair -->
+                        <line x1="85" y1="120" x2="70" y2="70" stroke="#fbbf24" stroke-width="8" stroke-linecap="round"/>
+                        <line x1="115" y1="120" x2="130" y2="70" stroke="#fbbf24" stroke-width="8" stroke-linecap="round"/>
+                        <!-- Legs -->
+                        <line x1="90" y1="155" x2="85" y2="180" stroke="#1f2937" stroke-width="8" stroke-linecap="round"/>
+                        <line x1="110" y1="155" x2="115" y2="180" stroke="#1f2937" stroke-width="8" stroke-linecap="round"/>
+                    </g>
+                    
+                    <!-- Bills Flying Around -->
+                    <g class="floating">
+                        <rect x="50" y="40" width="25" height="15" fill="#ef4444" rx="2"/>
+                        <text x="62" y="50" font-size="8" fill="white" text-anchor="middle">BILL</text>
+                    </g>
+                    <g class="floating" style="animation-delay: 0.5s">
+                        <rect x="140" y="30" width="25" height="15" fill="#ef4444" rx="2"/>
+                        <text x="152" y="40" font-size="8" fill="white" text-anchor="middle">RENT</text>
+                    </g>
+                    <g class="floating" style="animation-delay: 1s">
+                        <rect x="30" y="120" width="25" height="15" fill="#ef4444" rx="2"/>
+                        <text x="42" y="130" font-size="8" fill="white" text-anchor="middle">LOAN</text>
+                    </g>
+                    
+                    <!-- Stressed Person 2 -->
+                    <g class="stress-shake" style="animation-delay: 0.3s">
+                        <!-- Head -->
+                        <circle cx="300" cy="100" r="25" fill="#f59e0b"/>
+                        <!-- Face - crying -->
+                        <circle cx="292" cy="95" r="2" fill="#000"/>
+                        <circle cx="308" cy="95" r="2" fill="#000"/>
+                        <path d="M 290 110 Q 300 115 310 110" stroke="#000" stroke-width="2" fill="none"/>
+                        <!-- Tears -->
+                        <circle cx="290" cy="105" r="2" fill="#3b82f6"/>
+                        <circle cx="310" cy="105" r="2" fill="#3b82f6"/>
+                        <!-- Body -->
+                        <rect x="285" y="125" width="30" height="50" rx="15" fill="#ec4899"/>
+                        <!-- Arms - holding head -->
+                        <line x1="285" y1="140" x2="270" y2="90" stroke="#f59e0b" stroke-width="8" stroke-linecap="round"/>
+                        <line x1="315" y1="140" x2="330" y2="90" stroke="#f59e0b" stroke-width="8" stroke-linecap="round"/>
+                        <!-- Legs -->
+                        <line x1="290" y1="175" x2="285" y2="200" stroke="#1f2937" stroke-width="8" stroke-linecap="round"/>
+                        <line x1="310" y1="175" x2="315" y2="200" stroke="#1f2937" stroke-width="8" stroke-linecap="round"/>
+                    </g>
+                    
+                    <!-- Money Flying Away -->
+                    <g class="floating" style="animation-delay: 0.2s">
+                        <text x="200" y="60" font-size="24" fill="#22c55e">💸</text>
+                    </g>
+                    <g class="floating" style="animation-delay: 0.7s">
+                        <text x="250" y="80" font-size="20" fill="#22c55e">💸</text>
+                    </g>
+                    <g class="floating" style="animation-delay: 1.2s">
+                        <text x="180" y="100" font-size="18" fill="#22c55e">💸</text>
+                    </g>
+                    
+                    <!-- Chaos Elements -->
+                    <text x="200" y="150" font-size="16" fill="#ef4444" text-anchor="middle">STRESS</text>
+                    <text x="200" y="170" font-size="14" fill="#f59e0b" text-anchor="middle">CONFUSION</text>
+                    <text x="200" y="190" font-size="12" fill="#ef4444" text-anchor="middle">NO CONTROL</text>
+                </svg>
+                
+                <div class="bg-red-100 p-4 rounded-lg">
+                    <p class="text-red-800 font-semibold">😰 Bills everywhere, money disappearing, no clear plan!</p>
+                </div>
+            </div>
+            
+            <!-- Right Side - Solution -->
+            <div class="text-center">
+                <h2 class="text-2xl font-bold text-green-600 mb-6">After: Financial Control</h2>
+                
+                <!-- SVG Illustration of Solution -->
+                <svg viewBox="0 0 400 300" class="w-full h-64 mb-4">
+                    <!-- Background -->
+                    <rect width="400" height="300" fill="#f0fdf4"/>
+                    
+                    <!-- Happy Person (You) -->
+                    <g>
+                        <!-- Head -->
+                        <circle cx="200" cy="80" r="30" fill="#fbbf24"/>
+                        <!-- Face - confident smile -->
+                        <circle cx="190" cy="75" r="2" fill="#000"/>
+                        <circle cx="210" cy="75" r="2" fill="#000"/>
+                        <path d="M 185 90 Q 200 100 215 90" stroke="#000" stroke-width="2" fill="none"/>
+                        <!-- Body -->
+                        <rect x="180" y="110" width="40" height="60" rx="20" fill="#10b981"/>
+                        <!-- Arms - organizing -->
+                        <line x1="180" y1="130" x2="150" y2="120" stroke="#fbbf24" stroke-width="10" stroke-linecap="round"/>
+                        <line x1="220" y1="130" x2="250" y2="120" stroke="#fbbf24" stroke-width="10" stroke-linecap="round"/>
+                        <!-- Legs -->
+                        <line x1="185" y1="170" x2="180" y2="200" stroke="#1f2937" stroke-width="10" stroke-linecap="round"/>
+                        <line x1="215" y1="170" x2="220" y2="200" stroke="#1f2937" stroke-width="10" stroke-linecap="round"/>
+                    </g>
+                    
+                    <!-- Organized Budget Chart -->
+                    <g>
+                        <rect x="100" y="220" width="200" height="60" fill="#ffffff" stroke="#10b981" stroke-width="2" rx="5"/>
+                        <text x="200" y="235" font-size="10" fill="#10b981" text-anchor="middle" font-weight="bold">MONTHLY BUDGET</text>
+                        
+                        <!-- Budget bars -->
+                        <rect x="110" y="240" width="30" height="8" fill="#3b82f6"/>
+                        <text x="125" y="255" font-size="6" fill="#374151" text-anchor="middle">Rent</text>
+                        
+                        <rect x="150" y="240" width="20" height="8" fill="#f59e0b"/>
+                        <text x="160" y="255" font-size="6" fill="#374151" text-anchor="middle">Food</text>
+                        
+                        <rect x="180" y="240" width="15" height="8" fill="#ef4444"/>
+                        <text x="187" y="255" font-size="6" fill="#374151" text-anchor="middle">Bills</text>
+                        
+                        <rect x="205" y="240" width="25" height="8" fill="#22c55e"/>
+                        <text x="217" y="255" font-size="6" fill="#374151" text-anchor="middle">Savings</text>
+                        
+                        <rect x="240" y="240" width="20" height="8" fill="#8b5cf6"/>
+                        <text x="250" y="255" font-size="6" fill="#374151" text-anchor="middle">Fun</text>
+                        
+                        <rect x="270" y="240" width="20" height="8" fill="#06b6d4"/>
+                        <text x="280" y="255" font-size="6" fill="#374151" text-anchor="middle">Extra</text>
+                    </g>
+                    
+                    <!-- Organized Bills -->
+                    <g>
+                        <rect x="50" y="40" width="25" height="15" fill="#10b981" rx="2"/>
+                        <text x="62" y="50" font-size="8" fill="white" text-anchor="middle">PAID</text>
+                        
+                        <rect x="320" y="50" width="25" height="15" fill="#10b981" rx="2"/>
+                        <text x="332" y="60" font-size="8" fill="white" text-anchor="middle">PAID</text>
+                        
+                        <rect x="80" y="180" width="25" height="15" fill="#10b981" rx="2"/>
+                        <text x="92" y="190" font-size="8" fill="white" text-anchor="middle">PAID</text>
+                    </g>
+                    
+                    <!-- Success Elements -->
+                    <text x="200" y="30" font-size="20" text-anchor="middle">✅</text>
+                    <text x="350" y="100" font-size="18">📊</text>
+                    <text x="50" y="120" font-size="18">💰</text>
+                    
+                    <!-- Growth Arrow -->
+                    <path d="M 300 150 L 350 120 L 340 130 M 350 120 L 340 110" stroke="#22c55e" stroke-width="3" fill="none"/>
+                    <text x="360" y="125" font-size="12" fill="#22c55e">Growth!</text>
+                </svg>
+                
+                <div class="bg-green-100 p-4 rounded-lg">
+                    <p class="text-green-800 font-semibold">😌 Organized, planned, and growing your wealth!</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Call to Action -->
+        <div class="text-center bg-gradient-to-r from-blue-600 to-purple-600 text-white p-8 rounded-2xl">
+            <div class="mb-4">
+                <span class="bg-white bg-opacity-20 text-white px-4 py-2 rounded-full text-sm font-semibold tracking-wide">FINANCIAL ADVISOR</span>
+            </div>
+            <h1 class="text-3xl md:text-4xl font-bold mb-4">
+                Stop Struggling with Monthly Expenses!
+            </h1>
+            <p class="text-xl mb-6 text-blue-100">
+                I'm here to transform your financial chaos into organized success
+            </p>
+            <div class="grid md:grid-cols-3 gap-6 mb-8">
+                <div class="bg-white bg-opacity-20 p-4 rounded-lg">
+                    <span class="text-2xl block mb-2">📋</span>
+                    <h3 class="font-semibold mb-1">Budget Planning</h3>
+                    <p class="text-sm text-blue-100">Custom budgets that actually work</p>
+                </div>
+                <div class="bg-white bg-opacity-20 p-4 rounded-lg">
+                    <span class="text-2xl block mb-2">📊</span>
+                    <h3 class="font-semibold mb-1">Expense Tracking</h3>
+                    <p class="text-sm text-blue-100">Know exactly where every dollar goes</p>
+                </div>
+                <div class="bg-white bg-opacity-20 p-4 rounded-lg">
+                    <span class="text-2xl block mb-2">🎯</span>
+                    <h3 class="font-semibold mb-1">Financial Goals</h3>
+                    <p class="text-sm text-blue-100">Build wealth systematically</p>
+                </div>
+            </div>
+            <a href="https://www.fiverr.com/s/3839Vqx" target="_blank" class="inline-block bg-white text-blue-600 font-bold py-4 px-8 rounded-full text-lg hover:bg-gray-100 transition-all transform hover:scale-105 shadow-lg">
+                Get Your Financial Life Organized Today!
+            </a>
+        </div>
+    </div>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9716ad2281b6802b',t:'MTc1NTU3NTMxNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
